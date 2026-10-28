@@ -1,8 +1,8 @@
 # Личный проект «Седона»
 
 * Студент: [Екатерина Голикова](https://up.htmlacademy.ru/htmlcss-individual/3/user/2258373).
-* Наставник: `Неизвестно`.
-
+* Наставник: [Виктория Никитина](https://htmlacademy.ru/profile/id1217273).
+* Сайт: https://lerimetta.github.io/2258373-sedona-3/
 ---
 
 _Не удаляйте и не обращайте внимание на файлы:_<br>
